@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:DrctDbtTxInf xmlns:p="http://univ.fr/sepa26" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://univ.fr/sepa26 sepa26.tp1.xsd ">
+  <p:PmtId>REF-001</p:PmtId>
+  <p:InstdAmt Ccy="EUR">150.50</p:InstdAmt>
+  <p:DrctDbtTx>
+    <p:MndtRltdInf>
+      <p:MndtId>MANDAT-123456</p:MndtId>
+      <p:DtOfSgntr>2026-01-15</p:DtOfSgntr>
+    </p:MndtRltdInf>
+  </p:DrctDbtTx>
+  <p:DbtrAgt>
+    <p:FinInstnId>
+      <p:BIC>BNPAFRPP</p:BIC>
+    </p:FinInstnId>
+  </p:DbtrAgt>
+  <p:Dbtr>
+    <p:Nm>Jean Dupont</p:Nm>
+  </p:Dbtr>
+  <p:DbtrAcct>
+    <p:Id>
+      <p:IBAN>FR7630006000011234567890189</p:IBAN>
+    </p:Id>
+  </p:DbtrAcct>
+</p:DrctDbtTxInf>

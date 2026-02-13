@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Fichier non-valide : élément PmtId manquant et IBAN invalide -->
+<p:DrctDbtTxInf xmlns:p="http://univ.fr/sepa26" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://univ.fr/sepa26 sepa26.tp1.xsd ">
+  <p:InstdAmt Ccy="EUR">500.00</p:InstdAmt>
+  <p:DrctDbtTx>
+    <p:MndtRltdInf>
+      <p:MndtId>MANDAT-456</p:MndtId>
+      <p:DtOfSgntr>2026-01-20</p:DtOfSgntr>
+    </p:MndtRltdInf>
+  </p:DrctDbtTx>
+  <p:DbtrAgt>
+    <p:FinInstnId>
+      <p:BIC>CRLYFRPP</p:BIC>
+    </p:FinInstnId>
+  </p:DbtrAgt>
+  <p:Dbtr>
+    <p:Nm>Sophie Bernard</p:Nm>
+  </p:Dbtr>
+  <p:DbtrAcct>
+    <p:Id>
+      <p:IBAN>INVALID_IBAN</p:IBAN>
+    </p:Id>
+  </p:DbtrAcct>
+</p:DrctDbtTxInf>
+

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:DrctDbtTxInf xmlns:p="http://univ.fr/sepa26" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://univ.fr/sepa26 sepa26.tp1.xsd ">
+  <p:PmtId>REF-002</p:PmtId>
+  <p:InstdAmt Ccy="EUR">2500.00</p:InstdAmt>
+  <p:DrctDbtTx>
+    <p:MndtRltdInf>
+      <p:MndtId>MANDAT-789012</p:MndtId>
+      <p:DtOfSgntr>2026-02-01</p:DtOfSgntr>
+    </p:MndtRltdInf>
+  </p:DrctDbtTx>
+  <p:DbtrAgt>
+    <p:FinInstnId>
+      <p:BIC>SOGEFRPP</p:BIC>
+    </p:FinInstnId>
+  </p:DbtrAgt>
+  <p:Dbtr>
+    <p:Nm>Marie Martin</p:Nm>
+  </p:Dbtr>
+  <p:DbtrAcct>
+    <p:Id>
+      <p:IBAN>FR1420041010050500013M02606</p:IBAN>
+    </p:Id>
+  </p:DbtrAcct>
+  <p:RmtInf>Facture 2026-001</p:RmtInf>
+</p:DrctDbtTxInf>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:DrctDbtTxInf xmlns:p="http://univ.fr/sepa26" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://univ.fr/sepa26 sepa26.tp1.xsd ">
+  <p:PmtId>REF BI</p:PmtId>
+  <p:InstdAmt Ccy="EUR">1000.0</p:InstdAmt>
+  <p:DrctDbtTx>
+    <MndtRltdInf>
+      <MndtId>MndtId</MndtId>
+      <DtOfSgntr>2026-01-01</DtOfSgntr>
+    </MndtRltdInf>
+  </p:DrctDbtTx>
+  <p:DbtrAgt>
+    <FinInstnId>
+      <BIC>BANKFRPP</BIC>
+    </FinInstnId>
+  </p:DbtrAgt>
+  <p:Dbtr>
+    <Nm>Mr</Nm>
+  </p:Dbtr>
+  <p:DbtrAcct>
+    <Id>
+      <IBAN>FR763004136210001234567811</IBAN>
+    </Id>
+  </p:DbtrAcct>
+</p:DrctDbtTxInf>
